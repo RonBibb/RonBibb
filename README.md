@@ -17,6 +17,26 @@ ORCID: [0009-0004-1153-2464](https://orcid.org/0009-0004-1153-2464)
 
 ---
 
+## Professional focus
+
+- **Technical leadership and delivery:** 25+ years leading teams, owning
+  architecture, translating stakeholder needs into executable work, mentoring
+  developers, and carrying releases through production while remaining
+  hands-on.
+- **Healthcare platforms:** full-stack operations and medical-scheduling
+  systems across Azure and GCP, including React/.NET applications, KPI
+  dashboards, MEDITECH integrations, OCR/document intake, and operational data
+  pipelines.
+- **High-scale advertising and data systems:** real-time bid optimization at
+  approximately 11 billion requests per hour, CTV product development, and
+  streaming/ETL systems using C#/.NET, Spark/Scala, Kafka, Vertica, Impala,
+  Aerospike, Redis, and MinIO.
+- **Platform modernization:** repeated migrations from .NET Framework to .NET
+  Core and from AngularJS/legacy middle tiers to React, Next.js, React Native,
+  and direct API architectures.
+
+---
+
 ## Areas of interest
 
 | Area | Central question | Representative projects |
@@ -130,11 +150,7 @@ ORCID: [0009-0004-1153-2464](https://orcid.org/0009-0004-1153-2464)
 
 ---
 
-## Engineering
-
-I currently work on a full-stack medical scheduling platform using Azure
-Functions, React, Cosmos DB, SQL Server, healthcare-system integrations,
-document intelligence, and data pipelines.
+## Engineering toolkit
 
 - **Languages:** C# / .NET, Python, Java/Scala, TypeScript/JavaScript, SQL, Spark
 - **Cloud:** Azure, AWS, GCP
@@ -151,7 +167,7 @@ Azure Cosmos DB Developer Specialty
 ## Background
 
 - **MS Computer Science**, Georgia Southern University (2014)
-- **BS Computer Information Systems**, Georgia State University (1996)
+- **BA Computer Information Systems**, Georgia State University (1996)
 - **U.S. Navy Nuclear Reactor Operator**, 1988–1992
 
 Career path: Navy reactor operator → mainframe-to-web migrations → SOA/.NET
